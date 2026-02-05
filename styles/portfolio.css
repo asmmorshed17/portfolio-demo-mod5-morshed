@@ -4,6 +4,7 @@
     box-sizing: border-box;
 }
 
+/* shared style */
 .font-open-sans {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
@@ -12,6 +13,54 @@
     background-color: bisque;
 } */
 
+.logo h2{
+    font-size: 45px;
+    font-weight: 900;
+}
+.color-orange{
+    color: #FD6E0A;
+}
+
+.btn{
+    background-color:#FD6E0A ;
+    border: none;
+    padding: 18px 36px;
+    size: 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bolder;
+    /* padding-top:50px; */
+
+
+}
+/* main style */
 header{
     background-color: #FFF8F3;
+    padding-top: 50px;
 }
+
+nav{
+    width:71%;
+    max-width: 1480px;
+    /* border: 1px solid black; */
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+    align-items: center;
+}
+
+nav .menu a{
+    font-size: 20px;
+    color:#474747 ;
+    text-decoration: none;
+}
+
+
+
